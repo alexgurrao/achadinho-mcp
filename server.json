@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "br.com.ofertasachadinhos/achadinho",
+  "description": "Busca produtos reais no Brasil com preço conferido e datado: Shopee, Magalu, AliExpress e mais.",
+  "title": "Achadinho — maior buscador de ofertas com IA do Brasil",
+  "version": "1.0.0",
+  "websiteUrl": "https://ofertasachadinhos.com.br/conectar/",
+  "repository": {
+    "url": "https://github.com/alexgurrao/achadinho-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ofertasachadinhos.com.br/mcp"
+    }
+  ]
+}
