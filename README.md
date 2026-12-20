@@ -1,4 +1,6 @@
 # Achadinho MCP
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-alexgurrao-achadinho-mcp-8448b46f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-alexgurrao-achadinho-mcp-8448b46f)
+
 
 Servidor MCP remoto e gratuito do [Achadinho](https://ofertasachadinhos.com.br/) para buscar e comparar produtos reais à venda no Brasil, com preço conferido e datado, loja e link de compra na loja oficial. Somente leitura, sem login e sem chave de API.
 
